@@ -1,0 +1,14 @@
+[tools]
+pnpm = "10"
+
+[settings]
+experimental = true
+
+[env]
+_.path = ['{{config_root}}/node_modules/.bin']
+
+[tasks]
+dev= "next dev"
+build = "next build"
+start = "next start"
+lint = "eslint"
